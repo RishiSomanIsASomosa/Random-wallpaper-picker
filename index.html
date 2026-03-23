@@ -18,8 +18,11 @@ element to "lightblue" :
 <script>
 function myFunction() {
 document.getElementById("myDIV").style.backgroundColor = "lightblue";
-}
 
+var x = Math.random()*5;
+var colour = ["red", "blue", "green", "yellow", "orange"];
+document.getElementById("myDIV").style.backgroundColor = colour[Math.floor(x)];
+}
 </script>
 
 </body>
